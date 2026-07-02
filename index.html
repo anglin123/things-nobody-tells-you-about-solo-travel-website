@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Things Nobody Tells You About Solo Travel | Immersive Storytelling</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Discover the hidden, unromanticized truths of solo travel. An immersive 3D long-form story revealing the anxiety, loneliness, self-trust, and growth of traveling alone.">
+  <meta name="keywords" content="solo travel tips, solo travel guide, traveling alone, budget solo travel, solo travel experiences, first solo trip, student travel">
+  <meta name="author" content="Antigravity Cinematic Stories">
+  
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:title" content="Things Nobody Tells You About Solo Travel">
+  <meta property="og:description" content="The Instagram photos show the destination. This story shows everything in between.">
+  <meta property="og:type" content="website">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="loader-quote">"The most important person I met during my travels was myself."</div>
+    <div class="loader-bar-container">
+      <div class="loader-bar"></div>
+    </div>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="logo">SOLO<span>JOURNAL</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#intro">Intro</a></li>
+          <li><a href="#chapters">Chapters</a></li>
+          <li><a href="#timeline">Timeline</a></li>
+          <li><a href="#guide">Survival Guide</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+        </ul>
+      </nav>
+      <div class="nav-controls">
+        <button class="music-toggle" id="audio-toggle" title="Play Ambient Music">
+          <i data-lucide="volume-x"></i>
+        </button>
+        <button class="theme-toggle" id="theme-btn" title="Toggle Dark/Light Mode">
+          <i data-lucide="sun"></i>
+        </button>
+      </div>
+    </div>
+    <!-- Reading Progress Bar -->
+    <div class="progress-container">
+      <div id="reading-progress"></div>
+    </div>
+  </header>
+
+  <!-- Ambient Audio Banner (HUD Notification) -->
+  <div class="audio-banner" id="audio-banner">
+    <i data-lucide="music" style="color: var(--primary-color);"></i>
+    <span class="audio-text">Ambient synth audio active. Scroll to explore...</span>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <!-- WebGL Three.js Canvas -->
+    <canvas id="three-canvas"></canvas>
+    <div class="hero-overlay"></div>
+    
+    <div class="hero-content">
+      <div class="hero-tagline">The Reality of Wandering</div>
+      <h1 class="hero-title">Things Nobody Tells You<br>About Solo Travel</h1>
+      <p class="hero-subheadline">"The Instagram photos show the destination. This story shows everything in between."</p>
+      
+      <button class="btn-primary" id="begin-btn">
+        <span>Begin Journey</span>
+        <i data-lucide="arrow-down"></i>
+      </button>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator">
+      <span class="scroll-text">Scroll Down</span>
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Introduction -->
+  <section id="intro" class="intro-section fade-in-up">
+    <div class="container">
+      <span class="section-tag">Prologue</span>
+      <h2 class="section-title">The Myth of the Solo Traveler</h2>
+      
+      <div class="intro-grid">
+        <div class="intro-text">
+          <p>We see them on social media feeds every single day: the perfect overhead shots of a coffee mug resting on a hand-carved wooden table in Paris; the silhouette standing triumphantly atop a mist-shrouded peak in Vietnam; the careless stroll through the sunlit alleys of Rome, accompanied by captions like <em>"Find yourself"</em> or <em>"She flys on her own wings."</em></p>
+          <p>It is an industry designed to sell a dream. But the dream is heavily curated. The cameras never capture the boarding gate panic when your connecting flight gets cancelled at 2:00 AM, the cold feeling of eating a stale convenience store sandwich alone in a brightly lit, sterile train terminal, or the sudden, suffocating realization that if something goes wrong, you are entirely on your own.</p>
+          <p>This is not a story telling you to stay home. This is a story about what happens when you step out of your comfort zone, peel back the filter, and experience the unfiltered, terrifying, and deeply transformative truth of exploring the world by yourself.</p>
+        </div>
+        <div class="intro-quote-card">
+          <p class="intro-quote-text">"The exciting parts of solo travel are absolutely real. But so are the profoundly uncomfortable ones. It is in the tension between the two where growth happens."</p>
+          <div class="intro-quote-author">— Narrative Journal, 2026</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Chapters Wrapper -->
+  <div id="chapters">
+
+    <!-- Chapter 1 -->
+    <section class="chapter-section fade-in-up">
+      <div class="container">
+        <div class="chapter-grid">
+          <div class="chapter-content">
+            <div class="chapter-num">01</div>
+            <h2 class="chapter-title">Nobody Tells You That You'll Be Scared</h2>
+            <div class="chapter-text">
+              <p>The moment of boarding is not accompanied by orchestral crescendos. Instead, it is filled with a low-grade, vibrating dread. When the plane doors seal and the cabin pressure drops, a cold realization settles in your chest: you have actually done it. You have left behind the safety nets of home, the familiar voices, and the predictable schedules.</p>
+              <p>During the long hours above the clouds, anxiety takes many shapes. You worry about missing your connecting train. You worry about language barriers. You worry about getting lost in a city where you don't even know how to ask for water. You miss your family with an intensity that surprises you. It is a primal fear—the fear of the unknown, of making mistakes in public, of having no one to blame or turn to but yourself.</p>
+            </div>
+            
+            <!-- Interactive Journal Widget -->
+            <div class="interactive-journal">
+              <div class="journal-header">
+                <span class="journal-title">Diary: Flight LX-428</span>
+                <span class="journal-date">June 4, 2026</span>
+              </div>
+              <p class="journal-body">"Looking out the window over the Alps. My hands are slightly shaking. I keep double-checking my passport in my pocket every five minutes. Everyone else on the flight seems to know exactly where they are going, while I'm quietly terrified of what happens when I walk out of the terminal. Why did I book this?"</p>
+            </div>
+          </div>
+          
+          <div class="cafe-showcase">
+            <div class="svg-map-container" style="background: var(--bg-accent); display: flex; align-items: center; justify-content: center; height: 100%;">
+              <i data-lucide="plane-takeoff" style="width: 100px; height: 100px; color: var(--primary-color); opacity: 0.15; position: absolute;"></i>
+              <div style="text-align: center; z-index: 2; padding: 2rem;">
+                <h3 style="font-size: 1.2rem; color: var(--text-heading);">Departure Statistics</h3>
+                <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1.5rem;">Pre-trip anxiety affects over 78% of first-time solo travelers.</p>
+                <div style="display: flex; justify-content: space-around; gap: 10px;">
+                  <div style="background: rgba(255,255,255,0.03); border: 1px solid var(--glass-border); padding: 10px; border-radius: 8px; flex: 1;">
+                    <div style="font-size: 1.5rem; font-weight: 700; color: var(--primary-color);">42%</div>
+                    <div style="font-size: 0.75rem; color: var(--text-muted);">Fear of losing documents</div>
+                  </div>
+                  <div style="background: rgba(255,255,255,0.03); border: 1px solid var(--glass-border); padding: 10px; border-radius: 8px; flex: 1;">
+                    <div style="font-size: 1.5rem; font-weight: 700; color: var(--secondary-color);">36%</div>
+                    <div style="font-size: 0.75rem; color: var(--text-muted);">Fear of loneliness</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 2 -->
+    <section class="chapter-section fade-in-up">
+      <div class="container">
+        <div class="chapter-grid">
+          <div class="cafe-showcase">
+            <span class="cafe-sticker">Parisian Cafe</span>
+            <img class="cafe-img" src="assets/cozy_cafe.png" alt="Steaming coffee at a wooden table in a cafe">
+            <div class="cozy-overlay">
+              <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem;">Café de Flore</h3>
+              <p style="font-size: 0.85rem; margin-bottom: 0; opacity: 0.8;">A temporary sanctuary from the bustling city outside.</p>
+            </div>
+          </div>
+          
+          <div class="chapter-content">
+            <div class="chapter-num">02</div>
+            <h2 class="chapter-title">Eating Alone Feels Strange At First</h2>
+            <div class="chapter-text">
+              <p>One of the most immediate hurdles of solo travel is the dining table. In our societies, meals are deeply social events. Walking into a busy restaurant, requesting a table for "just one," and sitting down without a companion feels like holding up a sign that says <em>"I am alone."</em></p>
+              <p>At first, you might find yourself staring intensely at your phone, scrolling social media feeds to look busy. You eat quickly, pay the bill, and leave as fast as possible. But slowly, a shift occurs. You start looking up. You observe the local custom, study the architecture of the cafe, listen to the low murmur of foreign conversations, and realize that no one is judging you. You learn to savor the coffee, the food, and the sheer luxury of quiet contemplation.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 3 -->
+    <section class="chapter-section fade-in-up">
+      <div class="container">
+        <div class="chapter-grid">
+          <div class="chapter-content">
+            <div class="chapter-num">03</div>
+            <h2 class="chapter-title">Loneliness Will Visit You</h2>
+            <div class="chapter-text">
+              <p>You cannot escape yourself. In the middle of your journey, loneliness will inevitably find you. It often strikes during transition times—at dusk when the light changes, on quiet train rides between cities, or inside a silent hostel room while rain beats against the glass.</p>
+              <p>You will watch groups of friends laughing together at adjacent tables, or couples sharing a moment on a bridge, and feel a sharp ache of isolation. Social media makes it worse, flashing images of home dinners and birthdays you are missing. But this loneliness is not a failure; it is a clean slate. It forces you to sit with your thoughts, to figure out who you are when there is no one around to mirror or perform for.</p>
+            </div>
+          </div>
+          
+          <div class="rainy-canvas-container">
+            <canvas id="rain-canvas"></canvas>
+            <div class="rain-quote">"The rain in Kyoto fell with a quiet, heavy rhythm. I sat in my small hostel cabin, listening to the drops hit the tin roof, realizing that I hadn't spoken my native language in six days. It was terrifying, yet incredibly calm."</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 4 -->
+    <section class="chapter-section fade-in-up">
+      <div class="container">
+        <div class="chapter-grid">
+          <div class="map-widget">
+            <h3 style="font-size: 1.3rem; margin-bottom: 1rem;">Map of Wrong Turns</h3>
+            <div class="svg-map-container">
+              <svg id="svg-map" width="100%" height="100%" viewBox="0 0 400 300" style="background:#0f172a; border-radius: 8px;">
+                <!-- Grid gridlines -->
+                <line x1="50" y1="0" x2="50" y2="300" stroke="rgba(255,255,255,0.03)"/>
+                <line x1="150" y1="0" x2="150" y2="300" stroke="rgba(255,255,255,0.03)"/>
+                <line x1="250" y1="0" x2="250" y2="300" stroke="rgba(255,255,255,0.03)"/>
+                <line x1="350" y1="0" x2="350" y2="300" stroke="rgba(255,255,255,0.03)"/>
+                <line x1="0" y1="80" x2="400" y2="80" stroke="rgba(255,255,255,0.03)"/>
+                <line x1="0" y1="180" x2="400" y2="180" stroke="rgba(255,255,255,0.03)"/>
+                
+                <!-- Map paths -->
+                <path id="route-planned" d="M 50 250 L 150 200 L 250 120 L 350 80" stroke="#8e9aaf" stroke-width="3" stroke-dasharray="6,6" fill="none"/>
+                <path id="route-lost" d="M 50 250 L 120 180 L 180 230 L 220 140 L 290 190 L 350 80" stroke="#f77f00" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none" style="display: none;"/>
+                
+                <!-- Markers -->
+                <circle cx="50" cy="250" r="7" fill="#2ec4b6"/>
+                <text x="50" y="275" fill="#2ec4b6" font-size="10" text-anchor="middle" font-family="sans-serif">Start (Hostel)</text>
+                
+                <circle cx="350" cy="80" r="7" fill="#e71d36"/>
+                <text x="350" y="65" fill="#e71d36" font-size="10" text-anchor="middle" font-family="sans-serif">Destination (Castle)</text>
+                
+                <!-- Unexpected Discovery Marker -->
+                <g id="discovery-marker" style="display:none;">
+                  <circle cx="180" cy="230" r="6" fill="#fcbf49" class="pulse-dot"/>
+                  <text x="180" y="252" fill="#fcbf49" font-size="9" text-anchor="middle" font-family="sans-serif">Hidden Courtyard Cafe</text>
+                </g>
+              </svg>
+            </div>
+            
+            <div class="map-controls">
+              <button class="btn-map active" id="btn-show-planned">Planned Route</button>
+              <button class="btn-map" id="btn-show-lost">The "Wrong" Route</button>
+            </div>
+            
+            <div class="map-card-info" id="map-info-text">
+              The Planned Route represents the clean, linear path you see in brochures and guides. Perfect, straight, and thoroughly predictable.
+            </div>
+          </div>
+          
+          <div class="chapter-content">
+            <div class="chapter-num">04</div>
+            <h2 class="chapter-title">Getting Lost Becomes Part Of The Adventure</h2>
+            <div class="chapter-text">
+              <p>In our hyper-connected world, we have become allergic to being lost. Google Maps tracks our position to the millimeter, and Yelp lists the exact ratings of restaurants before we ever step inside. We have optimized serendipity out of our lives.</p>
+              <p>But when you travel alone, technology will eventually fail you. A dead phone battery, a missing street sign, or a mistranslated bus timetable will leave you stranded in an unfamiliar neighborhood. And that is when the magic happens. Without a screen to guide you, you look up. You notice the architecture, talk to locals, and accidentally discover a hidden medieval alleyway or a small family-run diner that wasn't on any blog. You realize that getting lost is not a mistake; it is the entry point of adventure.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 5 -->
+    <section class="chapter-section fade-in-up">
+      <div class="container">
+        <div class="chapter-grid">
+          <div class="chapter-content">
+            <div class="chapter-num">05</div>
+            <h2 class="chapter-title">You Learn To Trust Yourself</h2>
+            <div class="chapter-text">
+              <p>Who do you call when the train you're on splits in two directions and you don't speak the language? Or when your hostel booking is missing, and the receptionist is shaking their head? You don't have a friend to bounce ideas off of, or a partner to take charge. You only have yourself.</p>
+              <p>Solo travel forces a rapid acceleration of problem-solving skills. You learn to read the room, to trust your gut instincts about people, and to make quick, logical decisions under stress. With every successfully navigated crisis—big or small—your confidence grows. You stop asking others for permission or advice, recognizing that your internal compass is fully capable of navigating the world.</p>
+            </div>
+          </div>
+          
+          <div class="decision-widget">
+            <h3 style="font-size: 1.3rem; margin-bottom: 1rem;">Trust Your Instincts</h3>
+            <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1.5rem;">Interactive Scenario: You are at a train junction in Prague. Your train is cancelled. The next one leaves in 5 minutes, but the platform sign is only in Czech.</p>
+            
+            <div class="decision-options">
+              <button class="decision-btn" data-choice="ask">Find a conductor and point to your ticket</button>
+              <button class="decision-btn" data-choice="follow">Follow the crowd boarding the train opposite</button>
+              <button class="decision-btn" data-choice="wait">Wait for the ticket office to open in an hour</button>
+            </div>
+            
+            <div class="decision-result" id="decision-result">
+              <!-- JS will inject content here -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 6 -->
+    <section class="chapter-section fade-in-up">
+      <div class="container">
+        <div class="chapter-content" style="text-align: center; max-width: 800px; margin: 0 auto 3rem auto;">
+          <div class="chapter-num" style="display:inline-block;">06</div>
+          <h2 class="chapter-title">Small Moments Become The Best Memories</h2>
+          <div class="chapter-text">
+            <p>If you ask solo travelers about their favorite parts of a trip, they rarely mention the famous museums or the crowded historical monuments. Instead, they tell you about the quiet mornings before the city woke up, a warm conversation with a street vendor who gave them an extra pastry, or the slow sunset watched from a public park bench while listening to a distant street musician.</p>
+            <p>Without the distraction of constant chatter, your senses sharpen. You record these tiny fragments of life in high definition. They become a collection of private, beautiful landmarks that belong entirely to you.</p>
+          </div>
+        </div>
+        
+        <!-- Polaroid Layout -->
+        <div class="polaroid-gallery">
+          <div class="polaroid" onclick="openLightbox('assets/cozy_cafe.png', 'Cozy Café Mornings in Vienna')">
+            <img class="polaroid-img" src="assets/cozy_cafe.png" alt="Coffee and journal">
+            <div class="polaroid-caption">Quiet reflections. Vienna.</div>
+          </div>
+          <div class="polaroid" onclick="openLightbox('assets/mountain_peak.png', 'Mountain Sunrise in Swiss Alps')">
+            <img class="polaroid-img" src="assets/mountain_peak.png" alt="Mountain summit">
+            <div class="polaroid-caption">Worth the climb. Zermatt.</div>
+          </div>
+          <div class="polaroid" onclick="openLightbox('assets/travel_reality.png', 'Waiting in Tokyo rain')">
+            <img class="polaroid-img" src="assets/travel_reality.png" alt="Rainy streets">
+            <div class="polaroid-caption">Lost in translation. Tokyo.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 7 -->
+    <section class="chapter-section fade-in-up">
+      <div class="container">
+        <div class="chapter-grid">
+          <div class="comparison-slider-container" id="comparison-slider">
+            <div class="image-before">
+              <img src="assets/instagram_dream.png" alt="Instagram style beach sunset travel photo">
+              <span class="slider-label label-instagram">Instagram</span>
+            </div>
+            <div class="image-after">
+              <img src="assets/travel_reality.png" alt="Reality style rainy street travel photo">
+              <span class="slider-label label-reality">Reality</span>
+            </div>
+            <div class="slider-bar">
+              <div class="slider-handle">
+                <i data-lucide="chevrons-left-right"></i>
+              </div>
+            </div>
+          </div>
+          
+          <div class="chapter-content">
+            <div class="chapter-num">07</div>
+            <h2 class="chapter-title">Social Media Doesn't Show Everything</h2>
+            <div class="chapter-text">
+              <p>Social media feeds are an edited highlight reel. They filter out the mud, the food poisoning, the missed buses, and the endless hours of sitting on linoleum floors in airport terminals waiting for delays to resolve.</p>
+              <p>When you encounter a hurdle, it is easy to feel like you're doing solo travel "wrong" because your experience doesn't look like a postcard. The reality is that the bad days, the exhaustion, and the frustrations are the very price of admission for the spectacular days. Understanding this difference cures the anxiety of expectation.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 8 -->
+    <section class="chapter-section fade-in-up">
+      <div class="container">
+        <div class="chapter-grid">
+          <div class="chapter-content">
+            <div class="chapter-num">08</div>
+            <h2 class="chapter-title">Solo Travel Changes How You See Life</h2>
+            <div class="chapter-text">
+              <p>You return from solo travel a slightly different person. It is not because of the landmarks you saw, but because you spent weeks negotiating with your fears, choosing your own path, and sitting comfortably in your own silence.</p>
+              <p>You realize that the boundaries you thought kept you safe back home were often self-imposed. You return with a deeper trust in your own capabilities, a wider empathy for foreign cultures, and a quiet, unshakeable independence that remains with you for the rest of your life.</p>
+            </div>
+          </div>
+          
+          <div class="cafe-showcase" style="background: linear-gradient(135deg, rgba(247,127,0,0.1), rgba(252,191,73,0.05)); border: 1px solid var(--card-border); padding: 3rem; display: flex; flex-direction: column; justify-content: center; height: 100%;">
+            <h3 style="font-size: 1.5rem; color: var(--text-heading); margin-bottom: 1rem;">The Growth Quotient</h3>
+            <p style="font-size: 0.95rem; line-height: 1.7; margin-bottom: 0;">By stepping outside of your social bubble, you dismantle pre-programmed assumptions. You learn that most people across the globe are fundamentally kind, willing to help a stranger, and that the world is far less hostile than the evening news suggests.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Interactive Timeline -->
+  <section id="timeline" class="timeline-section">
+    <div class="container">
+      <span class="section-tag">Progress</span>
+      <h2 class="section-title">The Emotional Arc of the Solo Traveler</h2>
+      <p style="max-width: 600px; color: var(--text-muted); margin-bottom: 3rem;">A map of the internal landscape. As you scroll, observe how the initial vulnerability gives way to resilience and ultimate growth.</p>
+      
+      <div class="timeline-container">
+        <div class="timeline-line"></div>
+        <div class="timeline-progress" id="timeline-scroll-progress"></div>
+        
+        <!-- Timeline Item 1 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-step">Stage 1: Fear</div>
+            <h3 class="timeline-card-title">The Anxiety of Booking</h3>
+            <p class="timeline-card-desc">Impulse bookings followed by sudden buyer's remorse. A loop of questioning your own competence.</p>
+          </div>
+        </div>
+
+        <!-- Timeline Item 2 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-step">Stage 2: Departure</div>
+            <h3 class="timeline-card-title">Crossing the Threshold</h3>
+            <p class="timeline-card-desc">Standing at the boarding gate. Heart racing. A physical leaving behind of all comforts.</p>
+          </div>
+        </div>
+
+        <!-- Timeline Item 3 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-step">Stage 3: Mistakes</div>
+            <h3 class="timeline-card-title">The First Setback</h3>
+            <p class="timeline-card-desc">Taking the wrong train or losing an item. The immediate feeling that you are bad at this.</p>
+          </div>
+        </div>
+
+        <!-- Timeline Item 4 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-step">Stage 4: Loneliness</div>
+            <h3 class="timeline-card-title">Sitting in Silence</h3>
+            <p class="timeline-card-desc">The heavy dusk when you realize you have nobody to talk to. Coming face-to-face with yourself.</p>
+          </div>
+        </div>
+
+        <!-- Timeline Item 5 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-step">Stage 5: Discovery</div>
+            <h3 class="timeline-card-title">The Unplanned Joy</h3>
+            <p class="timeline-card-desc">An accidental landmark found by getting lost. A beautiful chat with a local stranger.</p>
+          </div>
+        </div>
+
+        <!-- Timeline Item 6 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-step">Stage 6: Confidence</div>
+            <h3 class="timeline-card-title">Decisive Navigation</h3>
+            <p class="timeline-card-desc">Solving transit problems calmly. Finding comfort in dining and exploring alone.</p>
+          </div>
+        </div>
+
+        <!-- Timeline Item 7 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-step">Stage 7: Freedom</div>
+            <h3 class="timeline-card-title">The Sensation of Flight</h3>
+            <p class="timeline-card-desc">Total liberation. Realizing you can change your schedule at a whim because you answer to no one.</p>
+          </div>
+        </div>
+
+        <!-- Timeline Item 8 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-step">Stage 8: Growth</div>
+            <h3 class="timeline-card-title">The Return Home</h3>
+            <p class="timeline-card-desc">Walking back into your old life, only to find your perspective on everything has expanded.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Solo Travel Survival Guide -->
+  <section id="guide" class="container">
+    <span class="section-tag">Survival Manual</span>
+    <h2 class="section-title">Solo Travel Survival Guide</h2>
+    <p style="max-width: 600px; color: var(--text-muted); margin-bottom: 3rem;">Practical interactive tools to prepare you for the psychological and logistical realities of traveling alone.</p>
+    
+    <!-- Tab Controls -->
+    <div class="survival-tabs">
+      <button class="tab-btn active" data-tab="packing">
+        <i data-lucide="backpack"></i> Packing Checklist
+      </button>
+      <button class="tab-btn" data-tab="safety">
+        <i data-lucide="shield-check"></i> Safety Systems
+      </button>
+      <button class="tab-btn" data-tab="budget">
+        <i data-lucide="wallet"></i> Budget Hacks
+      </button>
+      <button class="tab-btn" data-tab="confidence">
+        <i data-lucide="sparkles"></i> Confidence Hacks
+      </button>
+    </div>
+
+    <!-- Tab Panels -->
+    <!-- Packing -->
+    <div class="tab-pane active" id="tab-packing">
+      <div class="guide-grid">
+        <div class="guide-card">
+          <h3><i data-lucide="pocket" style="color: var(--primary-color);"></i> Essential Gear</h3>
+          <div class="checklist-item" onclick="toggleChecklist(this)">
+            <div class="checklist-checkbox"><i data-lucide="check"></i></div>
+            <span class="checklist-text"><strong>Compact Power Bank:</strong> Keeps your phone charged for offline maps when wandering.</span>
+          </div>
+          <div class="checklist-item" onclick="toggleChecklist(this)">
+            <div class="checklist-checkbox"><i data-lucide="check"></i></div>
+            <span class="checklist-text"><strong>Physical Copy of Documents:</strong> Store copies of passports, visas, and reservations separate from your phone.</span>
+          </div>
+          <div class="checklist-item" onclick="toggleChecklist(this)">
+            <div class="checklist-checkbox"><i data-lucide="check"></i></div>
+            <span class="checklist-text"><strong>Universal Travel Adapter:</strong> Ensure you can charge your electronics in any country.</span>
+          </div>
+        </div>
+        <div class="guide-card">
+          <h3><i data-lucide="lock" style="color: var(--primary-color);"></i> Security Details</h3>
+          <div class="checklist-item" onclick="toggleChecklist(this)">
+            <div class="checklist-checkbox"><i data-lucide="check"></i></div>
+            <span class="checklist-text"><strong>Heavy-Duty Padlocks:</strong> Essential for hostel lockers or locking suitcase zippers in transit.</span>
+          </div>
+          <div class="checklist-item" onclick="toggleChecklist(this)">
+            <div class="checklist-checkbox"><i data-lucide="check"></i></div>
+            <span class="checklist-text"><strong>Emergency Cash Reserve:</strong> Keep $100 hidden in a sock or phone case for emergency cash-only situations.</span>
+          </div>
+          <div class="checklist-item" onclick="toggleChecklist(this)">
+            <div class="checklist-checkbox"><i data-lucide="check"></i></div>
+            <span class="checklist-text"><strong>First-Aid kit:</strong> Include painkillers, bandages, rehydration salts, and motion sickness medication.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Safety -->
+    <div class="tab-pane" id="tab-safety">
+      <div class="guide-grid">
+        <div class="guide-card">
+          <h3><i data-lucide="phone-call" style="color: var(--primary-color);"></i> Digital Lifelines</h3>
+          <div class="expandable-tip">
+            <div class="tip-header" onclick="toggleTip(this)">
+              <h4>1. Live Location Sharing</h4>
+              <i data-lucide="chevron-down" class="tip-icon"></i>
+            </div>
+            <div class="tip-content">
+              <p>Keep a trusted friend or family member updated with your Google Maps location sharing, or use apps like WhatsApp to share your real-time position during overnight transits.</p>
+            </div>
+          </div>
+          <div class="expandable-tip">
+            <div class="tip-header" onclick="toggleTip(this)">
+              <h4>2. Register with Local Embassy</h4>
+              <i data-lucide="chevron-down" class="tip-icon"></i>
+            </div>
+            <div class="tip-content">
+              <p>Use programs like STEP (Smart Traveler Enrollment Program) if you are a US citizen, or your local government equivalent, to get safety alerts and make it easy to contact you in emergencies.</p>
+            </div>
+          </div>
+          <div class="expandable-tip">
+            <div class="tip-header" onclick="toggleTip(this)">
+              <h4>3. Offline Map Pre-Downloads</h4>
+              <i data-lucide="chevron-down" class="tip-icon"></i>
+            </div>
+            <div class="tip-content">
+              <p>Before arriving at a new destination, download the offline map area in Google Maps or Maps.me so you can navigate without active cellular data.</p>
+            </div>
+          </div>
+        </div>
+        <div class="guide-card">
+          <h3><i data-lucide="user-check" style="color: var(--primary-color);"></i> Social Safety</h3>
+          <div class="expandable-tip">
+            <div class="tip-header" onclick="toggleTip(this)">
+              <h4>1. The "Meeting a Friend" Lie</h4>
+              <i data-lucide="chevron-down" class="tip-icon"></i>
+            </div>
+            <div class="tip-content">
+              <p>If a stranger or a suspicious driver asks if you are traveling alone, always answer that you are meeting your partner or a friend nearby. It reduces vulnerability instantly.</p>
+            </div>
+          </div>
+          <div class="expandable-tip">
+            <div class="tip-header" onclick="toggleTip(this)">
+              <h4>2. Keep Hostel Card with You</h4>
+              <i data-lucide="chevron-down" class="tip-icon"></i>
+            </div>
+            <div class="tip-content">
+              <p>Always take a card from the hostel/hotel desk with the address written in the local script. If you get completely lost or lose your phone, you can show it to a taxi driver.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Budget -->
+    <div class="tab-pane" id="tab-budget">
+      <div class="guide-grid">
+        <div class="guide-card">
+          <h3><i data-lucide="percent" style="color: var(--primary-color);"></i> Smart Financials</h3>
+          <div class="checklist-item" onclick="toggleChecklist(this)">
+            <div class="checklist-checkbox"><i data-lucide="check"></i></div>
+            <span class="checklist-text"><strong>Multi-currency Bank Cards:</strong> Use modern cards like Wise or Revolut to get competitive exchange rates and avoid hefty bank fees.</span>
+          </div>
+          <div class="checklist-item" onclick="toggleChecklist(this)">
+            <div class="checklist-checkbox"><i data-lucide="check"></i></div>
+            <span class="checklist-text"><strong>Cook in Hostel Kitchens:</strong> Preparing just one meal a day (like breakfast) saves massive chunks of your daily travel budget.</span>
+          </div>
+          <div class="checklist-item" onclick="toggleChecklist(this)">
+            <div class="checklist-checkbox"><i data-lucide="check"></i></div>
+            <span class="checklist-text"><strong>Book Transit in Advance:</strong> Trains and long-distance buses are up to 60% cheaper when booked 3-4 weeks ahead instead of on the day.</span>
+          </div>
+        </div>
+        <div class="guide-card" style="display: flex; flex-direction: column; justify-content: center;">
+          <h3 style="border-bottom:none; margin-bottom: 0.5rem;"><i data-lucide="calculator" style="color: var(--primary-color);"></i> Budget Philosophy</h3>
+          <p style="font-size: 0.95rem; line-height: 1.7;">"A budget traveler is not someone who refuses to spend. It is someone who knows exactly *where* to spend. Skimp on accommodation or fancy dining, but never skimp on safety, emergency transits, or once-in-a-lifetime experiences."</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Confidence -->
+    <div class="tab-pane" id="tab-confidence">
+      <div class="guide-grid">
+        <div class="guide-card">
+          <h3><i data-lucide="smile" style="color: var(--primary-color);"></i> Eating Alone Confidence</h3>
+          <p style="font-size: 0.95rem; margin-bottom: 1.5rem;">If dining alone feels uncomfortable, ease into it with these steps:</p>
+          <div style="display: flex; flex-direction: column; gap: 15px;">
+            <div style="background: rgba(255,255,255,0.02); padding: 12px; border-radius: 8px; border-left: 3px solid var(--primary-color);">
+              <strong>Start with Cafés:</strong> Cafe settings are naturally designed for single readers, students, and laptop workers. It feels very low pressure.
+            </div>
+            <div style="background: rgba(255,255,255,0.02); padding: 12px; border-radius: 8px; border-left: 3px solid var(--secondary-color);">
+              <strong>Sit at the Bar Counter:</strong> Eating at the bar or counter facing the kitchen is far more interactive. You can chat with the barista or bartender.
+            </div>
+            <div style="background: rgba(255,255,255,0.02); padding: 12px; border-radius: 8px; border-left: 3px solid var(--primary-color);">
+              <strong>Bring a Book:</strong> A physical book provides a screen alternative that looks sophisticated and acts as an anchor for your attention.
+            </div>
+          </div>
+        </div>
+        <div class="guide-card">
+          <h3><i data-lucide="users" style="color: var(--primary-color);"></i> Making Friends</h3>
+          <div style="display: flex; flex-direction: column; gap: 15px;">
+            <div style="background: rgba(255,255,255,0.02); padding: 12px; border-radius: 8px; border-left: 3px solid var(--secondary-color);">
+              <strong>Join Free Walking Tours:</strong> These tours are absolute goldmines for meeting fellow solo travelers. You naturally walk and talk for 2 hours.
+            </div>
+            <div style="background: rgba(255,255,255,0.02); padding: 12px; border-radius: 8px; border-left: 3px solid var(--primary-color);">
+              <strong>Hostel Social Events:</strong> Even if you don't stay in a hostel dorm, many hostel bars organize trivia nights or pub crawls open to anyone.
+            </div>
+            <div style="background: rgba(255,255,255,0.02); padding: 12px; border-radius: 8px; border-left: 3px solid var(--secondary-color);">
+              <strong>Use Apps:</strong> Bumble BFF or solo travel Facebook groups are great for finding people interested in sharing a museum trip or meal.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Photo Gallery -->
+  <section id="gallery" class="gallery-section">
+    <div class="container">
+      <span class="section-tag">Visuals</span>
+      <h2 class="section-title">Wandering In Frames</h2>
+      <p style="max-width: 600px; color: var(--text-muted); margin-bottom: 2rem;">A curated snapshot gallery documenting the places, commutes, and quiet spaces of independent travel.</p>
+      
+      <div class="gallery-grid">
+        <div class="gallery-item gallery-tall" onclick="openLightbox('assets/cozy_cafe.png', 'Vienna Café corner')">
+          <img src="assets/cozy_cafe.png" alt="Vienna Cafe">
+          <div class="gallery-info">
+            <h4>Café Corner</h4>
+            <p>Vienna, Austria</p>
+          </div>
+        </div>
+        <div class="gallery-item" onclick="openLightbox('assets/mountain_peak.png', 'Trekking Swiss mountains')">
+          <img src="assets/mountain_peak.png" alt="Switzerland mountain">
+          <div class="gallery-info">
+            <h4>Alpine Sunrise</h4>
+            <p>Zermatt, Switzerland</p>
+          </div>
+        </div>
+        <div class="gallery-item gallery-wide" onclick="openLightbox('assets/instagram_dream.png', 'Perfect beach day in Bali')">
+          <img src="assets/instagram_dream.png" alt="Bali Beach">
+          <div class="gallery-info">
+            <h4>Curated Paradise</h4>
+            <p>Bali, Indonesia</p>
+          </div>
+        </div>
+        <div class="gallery-item" onclick="openLightbox('assets/travel_reality.png', 'Rainy city streets')">
+          <img src="assets/travel_reality.png" alt="Rainy city streets">
+          <div class="gallery-info">
+            <h4>Dusk Monsoon</h4>
+            <p>Tokyo, Japan</p>
+          </div>
+        </div>
+        <div class="gallery-item gallery-tall" onclick="openLightbox('assets/cozy_cafe.png', 'Quiet coffee reading')">
+          <img src="assets/cozy_cafe.png" alt="Coffee cup and reading book">
+          <div class="gallery-info">
+            <h4>Solitary Coffee</h4>
+            <p>Paris, France</p>
+          </div>
+        </div>
+        <div class="gallery-item" onclick="openLightbox('assets/mountain_peak.png', 'Standing at a cliff edge')">
+          <img src="assets/mountain_peak.png" alt="Zermatt peak hike">
+          <div class="gallery-info">
+            <h4>Overlooking Mountains</h4>
+            <p>Zermatt, Switzerland</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal Container -->
+  <div class="lightbox-modal" id="lightbox" onclick="closeLightbox(event)">
+    <div class="lightbox-content">
+      <button class="lightbox-close" onclick="closeLightbox(event)">&times;</button>
+      <img class="lightbox-img" id="lightbox-img" src="" alt="Zoomed view">
+      <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <!-- Related Posts -->
+  <section class="related-posts">
+    <div class="container">
+      <span class="section-tag">Resources</span>
+      <h2 class="section-title">Further Reading</h2>
+      
+      <div class="posts-grid">
+        <!-- Post 1 -->
+        <div class="post-card">
+          <div class="post-img-container">
+            <img class="post-img" src="assets/cozy_cafe.png" alt="Café interior">
+          </div>
+          <div class="post-info">
+            <div class="post-meta">Logistics</div>
+            <h3 class="post-title"><a href="#">How to Plan Your First Solo Travel Itinerary</a></h3>
+            <p class="post-desc">A step-by-step layout for booking flights, hotels, and local activities without feeling overwhelmed.</p>
+          </div>
+        </div>
+        <!-- Post 2 -->
+        <div class="post-card">
+          <div class="post-img-container">
+            <img class="post-img" src="assets/travel_reality.png" alt="Rainy city lighting">
+          </div>
+          <div class="post-info">
+            <div class="post-meta">Safety</div>
+            <h3 class="post-title"><a href="#">A Solo Traveler's Guide to Travel Insurance</a></h3>
+            <p class="post-desc">Breaking down policies, emergency coverages, and how to file a claim when you're abroad.</p>
+          </div>
+        </div>
+        <!-- Post 3 -->
+        <div class="post-card">
+          <div class="post-img-container">
+            <img class="post-img" src="assets/mountain_peak.png" alt="Swiss mountain trail">
+          </div>
+          <div class="post-info">
+            <div class="post-meta">Psychology</div>
+            <h3 class="post-title"><a href="#">Navigating the Post-Trip Blues</a></h3>
+            <p class="post-desc">Why returning home can feel like a setback, and how to integrate your travel growth back into your daily routine.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Comments System -->
+  <section class="comments-section">
+    <div class="container">
+      <span class="section-tag">Discussion</span>
+      <h2 class="section-title">Share Your Journey</h2>
+      <p style="max-width: 600px; color: var(--text-muted); margin-bottom: 3rem;">Have you traveled alone? Share your anxieties, your hidden discoveries, and the lessons you brought back home.</p>
+      
+      <div class="comments-container">
+        <!-- Comment Submission Form -->
+        <form class="comment-form" id="comment-form">
+          <h3>Leave a Comment</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <input type="text" class="form-control" id="comment-name" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+              <input type="email" class="form-control" id="comment-email" placeholder="Your Email (will not be published)" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <textarea class="form-control" id="comment-body" placeholder="Write your reflection here..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary" style="padding: 12px 24px;">Post Comment</button>
+        </form>
+
+        <!-- Live Comments Dashboard -->
+        <div class="comment-list" id="comment-list">
+          <!-- Comments will be dynamically loaded via local storage -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating AI Assistant Widget -->
+  <div class="ai-assistant-widget">
+    <div class="ai-chat-window" id="ai-chat-window">
+      <div class="ai-chat-header">
+        <div class="ai-header-title">
+          <div class="ai-header-dot"></div>
+          <span class="ai-header-name">Solo Travel Assistant</span>
+        </div>
+        <button class="ai-chat-close" id="ai-close-btn" title="Close Chat">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+      <div class="ai-chat-messages" id="ai-messages">
+        <div class="ai-msg ai-msg-assistant">
+          Hi there! I am your virtual travel assistant. Ask me anything about solo travel safety, packing, budget tips, or coping with loneliness!
+        </div>
+      </div>
+      <form class="ai-chat-input-area" id="ai-chat-form">
+        <input type="text" class="ai-input" id="ai-input-text" placeholder="Ask a travel question..." required>
+        <button type="submit" class="ai-send-btn" title="Send Message">
+          <i data-lucide="send"></i>
+        </button>
+      </form>
+    </div>
+    <button class="ai-launcher" id="ai-launcher-btn" title="Open Travel Assistant">
+      <i data-lucide="message-square"></i>
+    </button>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h2>SOLO<span>JOURNAL</span></h2>
+          <p>An immersive long-form travel project designed to reveal the quiet realities, setbacks, and triumphs of exploring the world alone.</p>
+        </div>
+        <div class="footer-links">
+          <h3>Sitemap</h3>
+          <ul>
+            <li><a href="#intro">Prologue</a></li>
+            <li><a href="#chapters">Chapters</a></li>
+            <li><a href="#timeline">Emotional Arc</a></li>
+            <li><a href="#guide">Survival Guide</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h3>Subscribe</h3>
+          <p class="newsletter-desc">Subscribe to receive monthly long-form journals and travel guides.</p>
+          <form class="newsletter-form" id="newsletter-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing!'); this.reset();">
+            <div class="newsletter-input-group">
+              <input type="email" class="form-control" placeholder="Your Email" required style="padding: 10px 14px; font-size: 0.85rem;">
+              <button type="submit" class="newsletter-btn">Join</button>
+            </div>
+          </form>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <div class="copyright">
+          &copy; 2026 Solo Journal Project. Built with passion &amp; authenticity.
+        </div>
+        <div class="social-sharing">
+          <button class="share-btn" title="Share on Twitter" onclick="alert('Shared on Twitter!')">
+            <i data-lucide="twitter"></i>
+          </button>
+          <button class="share-btn" title="Share on Facebook" onclick="alert('Shared on Facebook!')">
+            <i data-lucide="facebook"></i>
+          </button>
+          <button class="share-btn" title="Share on Instagram" onclick="alert('Shared on Instagram!')">
+            <i data-lucide="instagram"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <!-- Libraries (CDNs) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Custom Project Scripts -->
+  <script src="three-scene.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
